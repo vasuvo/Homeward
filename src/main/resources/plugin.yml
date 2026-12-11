@@ -1,0 +1,17 @@
+name: Homeward
+version: "${version}"
+main: io.vasuvo.homeward.HomewardPlugin
+api-version: "26.3"
+description: /home to your bed or respawn anchor and /spawn to the world spawn, after a short countdown that moving or taking damage cancels.
+authors: [vasuvo]
+website: https://github.com/vasuvo/Homeward
+
+# Commands are registered through the Brigadier lifecycle API, not declared here.
+
+permissions:
+  homeward.home:
+    description: Allows /home (teleport to your bed or respawn anchor).
+    default: true
+  homeward.spawn:
+    description: Allows /spawn (teleport to the world spawn).
+    default: true

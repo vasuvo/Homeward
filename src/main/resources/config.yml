@@ -1,0 +1,6 @@
+# Seconds the player has to stand still (and not take damage) before /home or /spawn teleports them.
+warmup-seconds: 3
+
+# How far (in blocks) the player may drift from where they ran the command before the teleport is
+# cancelled. Looking around never cancels it.
+move-tolerance: 0.5
